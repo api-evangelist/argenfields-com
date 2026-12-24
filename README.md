@@ -64,24 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ArgenFields is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+ArgenFields is a farmland information site and data API covering Argentina, Brazil, Uruguay and the contiguous United States. For any parcel polygon or point it computes a technical report from official public sources (soil maps, terrain, climate, water, crop history by satellite, estimated land value and rent, legal restrictions), alongside farmland listings for sale and rent and per-country tools. Its developer API returns soil, estimated land value, crop history and EU Deforestation Regulation (EUDR) evidence for a plot, plus grain prices, land prices and district profiles, with Paraguay and Bolivia covered for soil, crop history and EUDR; access is included in the paid Plus and Pro plans, and a remote MCP server is documented.
 
-**Areas:** Company
+**Areas:** Company · Agriculture · Farmland · Geospatial · Soil Data · Land Valuation · EUDR · Commodity Prices · Latin America · MCP
 
 ## ArgenFields on APIs.io
 
 Everything profiled for ArgenFields is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/argenfields-com/](https://apis.io/providers/argenfields-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (11)
+
+- [ArgenFields Emergencias API](https://apis.io/apis/argenfields-com/argenfields-com-emergencias-api/) — The Emergencias API from ArgenFields, for emergencias.
+- [ArgenFields Eudr API](https://apis.io/apis/argenfields-com/argenfields-com-eudr-api/) — The Eudr API from ArgenFields, for eudr.
+- [ArgenFields Eventos API](https://apis.io/apis/argenfields-com/argenfields-com-eventos-api/) — The Eventos API from ArgenFields, for eventos.
+- [ArgenFields Historia API](https://apis.io/apis/argenfields-com/argenfields-com-historia-api/) — The Historia API from ArgenFields, for historia.
+- [ArgenFields Normas API](https://apis.io/apis/argenfields-com/argenfields-com-normas-api/) — The Normas API from ArgenFields, for normas.
+- [ArgenFields Noticias API](https://apis.io/apis/argenfields-com/argenfields-com-noticias-api/) — The Noticias API from ArgenFields, for noticias.
+- [ArgenFields Precios API](https://apis.io/apis/argenfields-com/argenfields-com-precios-api/) — The Precios API from ArgenFields, for precios.
+- [ArgenFields Suelo API](https://apis.io/apis/argenfields-com/argenfields-com-suelo-api/) — The Suelo API from ArgenFields, for suelo.
+- [ArgenFields Tierra API](https://apis.io/apis/argenfields-com/argenfields-com-tierra-api/) — The Tierra API from ArgenFields, for tierra.
+- [ArgenFields Valor API](https://apis.io/apis/argenfields-com/argenfields-com-valor-api/) — The Valor API from ArgenFields, for valor.
+- [ArgenFields Zona API](https://apis.io/apis/argenfields-com/argenfields-com-zona-api/) — The Zona API from ArgenFields, for zona.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ArgenFields Agentic Access](https://apis.io/agentic-access/argenfields-com/argenfields-com-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [Cupo](https://apis.io/schemas/argenfields-com/argenfields-com-cupo/)
+- [Fuente](https://apis.io/schemas/argenfields-com/argenfields-com-fuente/)
+- [Pedido](https://apis.io/schemas/argenfields-com/argenfields-com-pedido/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Argenfields Com Context](https://apis.io/jsonld/argenfields-com/argenfields-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ArgenFields Openapi Overlay](https://apis.io/overlays/argenfields-com/argenfields-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ArgenFields API Rules](https://apis.io/rules/argenfields-com/argenfields-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ArgenFields Authentication](https://apis.io/security/argenfields-com/argenfields-com-authentication/)
+- [ArgenFields Domain Security](https://apis.io/security/argenfields-com/argenfields-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ArgenFields Plans Pricing](https://apis.io/plans/argenfields-com/argenfields-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ArgenFields Rate Limits](https://apis.io/rate-limits/argenfields-com/argenfields-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.argenfields.com/en/desarrolladores)
+- [Website](https://www.argenfields.com/en)
 - [Documentation](https://www.argenfields.com/en/desarrolladores/docs)
+- [Pricing](https://www.argenfields.com/en/planes)
+- [Support](https://www.argenfields.com/en/ayuda)
+- [Terms of service](https://www.argenfields.com/en/legal/terminos)
+- [Privacy policy](https://www.argenfields.com/en/legal/privacidad)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/argenfields-com/](https://apis.io/providers/argenfields-com/).
+**Kin Score 57.4** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 67.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 40.0 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 56.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/argenfields-com/](https://apis.io/providers/argenfields-com/).
 
 ## How this profile is made
 
